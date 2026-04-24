@@ -1,0 +1,12 @@
+{
+  // Path to the Python 3 interpreter that hosts the MCP server.
+  // Must have `mcp`, `pyserial`, and `mpremote` installed.
+  "python_path": "python3",
+
+  // Optional serial port to pin. Leave null to auto-detect a connected board.
+  // Examples: "/dev/cu.usbmodem1101", "/dev/ttyUSB0", "COM3"
+  "default_port": null,
+
+  // Serial baud rate; 115200 matches stock MicroPython.
+  "baudrate": 115200
+}

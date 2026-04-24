@@ -1,0 +1,10 @@
+id = "micropython"
+name = "MicroPython"
+description = "Work with MicroPython devices (ESP32, Pico, Pyboard, micro:bit) from Zed. Auto-detects USB devices, lists/reads/writes files on the board, runs code, and exposes a REPL bridge — all through the Zed AI assistant via MCP."
+version = "0.1.0"
+schema_version = 1
+authors = ["Adam Ragac"]
+repository = "https://github.com/adamragac/micropython-zed"
+
+[context_servers.micropython]
+name = "MicroPython"
